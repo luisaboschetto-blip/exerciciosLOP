@@ -1,0 +1,22 @@
+enquanto verdadeiro:
+
+    inteiro numFaltas   
+    real notaFinal
+    
+    ler(numFaltas)
+    ler(notaFinal)
+    
+    se numFaltas<0:
+        escrever("Insira um valor válido. ")
+    
+    senão se numFaltas>15:
+        escrever("reprovado por falta. ")
+        parar
+        
+    senão se notaFinal>=50.0:
+        escrever("Aprovado. ")
+        parar
+        
+    senão:
+        escrever("Reprovado por nota ")
+        parar

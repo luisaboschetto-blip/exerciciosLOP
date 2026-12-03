@@ -1,0 +1,14 @@
+#Declara uma variável
+
+inteiro A 
+
+#Recebe o valor da variável
+
+ler(A)
+
+#Verifica se ela é multipla de 3 e de 5 ao mesmo tempo
+
+se A mod 3 = 0 e A mod 5 = 0:
+    escrever("É múltiplo de 3 e 5")
+senão:
+    escrever("Não é múltiplo de 3 e 5")

@@ -1,0 +1,11 @@
+# Declarar as variáveis
+inteiro A
+
+# Entrada de dados
+ler(A)
+
+# Verificar se A é maior ou menor que zero
+se A>=0:
+    escrever("O dobro desse número é: ", A*2)
+senão:
+    escrever("O tripo desse número é: ",A*3)

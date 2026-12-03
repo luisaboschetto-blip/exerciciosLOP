@@ -1,0 +1,12 @@
+#Declara variável
+
+inteiro A
+
+#Solicita a entrada do valor da variável
+
+ler(A)
+
+se A mod 2 = 0:
+    escrever("É par, somando mais cinco: ", A+5)
+senão:
+    escrever("É ímpar, somando mais oito: ", A+8)

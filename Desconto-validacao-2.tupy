@@ -1,0 +1,19 @@
+
+enquanto verdadeiro:
+
+    real dinheiro
+    real desconto
+
+    ler(dinheiro)
+    
+    se dinheiro<0.0:
+        escrever("Insira um valor válido")
+
+    senão se dinheiro>100.0:
+        desconto <- dinheiro-(dinheiro*0.10)
+        escrever("Valor: ", desconto)
+        parar
+    senão:
+        desconto <- dinheiro-(dinheiro*0.05)
+        escrever("Valor: ", desconto)
+        parar

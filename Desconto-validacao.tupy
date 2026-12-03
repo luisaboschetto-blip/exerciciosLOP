@@ -1,0 +1,13 @@
+#Declara uma variável
+
+real dinheiro
+real desconto
+
+ler(dinheiro)
+
+se dinheiro>100.0:
+    desconto <- dinheiro-(dinheiro*0.10)
+    escrever("Valor: ", desconto)
+senão:
+    desconto <- dinheiro-(dinheiro*0.05)
+    escrever("Valor: ", desconto)
